@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Off: MMacro reads Roblox's logs and cache, sends keys and clicks to it and records the screen. -->
+	<key>com.apple.security.app-sandbox</key>
+	<false/>
+	<!-- Only for the Discord bot's /pc command (restart or shut down through System Events). -->
+	<key>com.apple.security.automation.apple-events</key>
+	<true/>
+</dict>
+</plist>
